@@ -1,24 +1,14 @@
-<h1 align="center">Hi 👋, I'm Muhammad Tamim</h1>
-<h3 align="center">BSIT Undergraduate | Web Developer</h3>
+# Hi 👋, I'm Muhammad Tamim
 
-- 🔭 I’m currently working on **Masafi Fleet Sync (Final Year Project)**
+### Full-Stack Developer | React, TypeScript, Node.js & NestJS
 
-- 🌱 I’m currently learning **Advanced React Hooks and Docker Compose**
+- 🎓 Final-semester BSIT student at NUML (graduating Jan 2027)
+- 💻 Former Software Engineering Intern at Cognitive Healthcare International (Aug – Nov 2026)
+- 🛠️ Building full-stack web apps, REST APIs, and AI workflow tools with React, NestJS, PostgreSQL & Prisma
+- 🚚 Working on **Masafi Fleet Sync** (Final Year Project) — multi-role logistics & dispatch platform
+- 📫 Reach me at **tamimsatti90@gmail.com** | [LinkedIn](https://www.linkedin.com/in/muhammad-tamim1/)
 
-- 🤝 I’m looking for help with **Masafi Fleet Sync (Final Year Project)**
-
-- 👨‍💻 All of my projects are available at [https://github.com/Tamim-Muhammad](https://github.com/Tamim-Muhammad)
-
-- 💬 Ask me about **React, PHP, MySQL, and Web Development**
-
-- 📫 How to reach me **tamimsatti90@gmail.com**
-
-- 📄 Know about my experiences [https://www.linkedin.com/in/muhammad-tamim1/](https://www.linkedin.com/in/muhammad-tamim1/)
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/muhammad-tamim1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="muhammad-tamim1" height="30" width="40" /></a>
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+### Tech Stack
+- **Frontend:** React, TypeScript, JavaScript, Tailwind CSS, HTML5, CSS3
+- **Backend & Database:** Node.js, NestJS, PostgreSQL, Prisma, SQL
+- **AI & Tools:** Gemini API, Ollama, Gmail API, Telegram Bot API, Docker, Git, GitHub
